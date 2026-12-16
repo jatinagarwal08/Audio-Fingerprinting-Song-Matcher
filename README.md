@@ -36,7 +36,7 @@ This approach is designed to tolerate changes in the query's starting position a
 ## Repository structure
 
 ```text
-song-matcher-main/
+Audio-Fingerprinting-Song-Matcher-main/
 ├── app.py                 # Streamlit application and fingerprinting pipeline
 ├── database.pkl.gz        # Precomputed compressed song-fingerprint database
 ├── requirements.txt       # Python dependencies
